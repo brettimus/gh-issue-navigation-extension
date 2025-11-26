@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "GitHub PR List Navigation",
+  "version": "1.0",
+  "description": "Navigate PR lists with keyboard: oi1-oi9",
+  "content_scripts": [
+    {
+      "matches": ["https://github.com/*/pulls*"],
+      "js": ["content.js"]
+    }
+  ]
+}
